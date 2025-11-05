@@ -31,7 +31,7 @@ class ItemCard extends StatelessWidget {
               ),
             );
 
-          if (item.name == "Tambah Produk") {
+          if (item.name == "Add News") {
             Navigator.push(
               context,
               MaterialPageRoute(builder: (context) => const NewsFormPage()),
